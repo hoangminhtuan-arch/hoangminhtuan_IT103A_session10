@@ -1,0 +1,18 @@
+#content{
+    border: 2px solid;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+    height: 100vh;
+    gap: 20px
+}
+.item_1{
+    flex-grow: 2;
+}
+.item_2, .item_3{
+    flex-grow: 1;
+}
+.item_3{
+    order: -1;
+}
